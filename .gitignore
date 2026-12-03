@@ -1,0 +1,45 @@
+# Dependances et build
+/node_modules
+/.next
+/out
+/build
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets et variables d'environnement (ne jamais commiter)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.crt
+
+# Deploiement Vercel (lien local du projet)
+.vercel
+
+# Fichiers generes par scripts/copy-zxing-wasm.mjs (prebuild / predev)
+/public/zxing
+
+# Journaux
+*.log
+dev.err
+npm-debug.log*
+
+# Fichiers temporaires et sauvegardes de base de donnees
+tmp-*
+*.dump
+*.bak
+*.sql.gz
+
+# Systeme et editeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Outils d'assistance IA locaux
+.bob/
+# Documentation d'installation locale (non publiee)
+README.md

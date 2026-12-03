@@ -1,0 +1,38 @@
+{
+  "name": "theatre-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/copy-zxing-wasm.mjs",
+    "dev": "next dev -H 127.0.0.1",
+    "prebuild": "node scripts/copy-zxing-wasm.mjs",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "db:migrate": "node src/lib/db-migrate.js"
+  },
+  "dependencies": {
+    "@botom/quill-resize-module": "2.2.2",
+    "@upstash/ratelimit": "2.2.4",
+    "@upstash/redis": "1.41.1",
+    "barcode-detector": "3.2.5",
+    "bcryptjs": "3.0.2",
+    "csv-stringify": "6.5.2",
+    "jsonwebtoken": "9.0.2",
+    "next": "16.4.6",
+    "nodemailer": "10.6.3",
+    "pdfkit": "0.15.2",
+    "pg": "8.13.3",
+    "qrcode": "1.5.4",
+    "quill": "^2.0.2",
+    "quill-delta": "5.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-quill-new": "^3.7.0",
+    "sanitize-html": "2.18.2",
+    "stripe": "17.7.0"
+  },
+  "devDependencies": {
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6"
+  }
+}
